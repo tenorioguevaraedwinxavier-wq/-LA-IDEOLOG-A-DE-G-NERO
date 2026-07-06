@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ideología de Género · Perspectiva Bíblica</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #fcf8f0;
+      font-family: 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+      padding: 2rem 1.5rem;
+      display: flex;
+      justify-content: center;
+    }
+
+    .container {
+      max-width: 820px;
+      width: 100%;
+      background: #ffffff;
+      border-radius: 36px;
+      padding: 2.5rem 2.2rem;
+      box-shadow: 0 20px 40px -12px rgba(0, 0, 0, 0.2);
+      transition: all 0.2s;
+      border: 1px solid #efe6d8;
+    }
+
+    /* Títulos y textos */
+    h1 {
+      font-size: 2.4rem;
+      font-weight: 700;
+      color: #2b2b2b;
+      letter-spacing: -0.5px;
+      line-height: 1.2;
+      margin-bottom: 0.2rem;
+    }
+
+    .subtitulo {
+      font-size: 1.3rem;
+      font-weight: 400;
+      color: #6b4f3c;
+      background: #f3ede6;
+      display: inline-block;
+      padding: 0.3rem 1.6rem;
+      border-radius: 60px;
+      margin-top: 0.2rem;
+      margin-bottom: 1.8rem;
+    }
+
+    .cita-biblia {
+      background: #f5efe8;
+      padding: 1.5rem 2rem;
+      border-radius: 28px;
+      font-size: 1.4rem;
+      font-weight: 500;
+      color: #1e3b3b;
+      border-left: 8px solid #b68b6b;
+      margin-bottom: 2.2rem;
+      box-shadow: inset 0 2px 6px rgba(0,0,0,0.02);
+    }
+
+    .cita-biblia i {
+      font-style: normal;
+      background: #d9cbbc;
+      padding: 0.1rem 0.6rem;
+      border-radius: 20px;
+      color: #2d241c;
+      font-weight: 400;
+    }
+
+    .lead {
+      font-size: 1.2rem;
+      color: #3d2e24;
+      line-height: 1.6;
+      margin-bottom: 2.2rem;
+      padding: 0 0.2rem;
+    }
+
+    /* Bloques de sección */
+    .seccion {
+      margin-top: 2.5rem;
+      border-top: 1px solid #e5dbd1;
+      padding-top: 2rem;
+    }
+
+    .seccion-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 0.8rem;
+    }
+
+    .seccion-header h2 {
+      font-size: 1.8rem;
+      font-weight: 650;
+      color: #1f2e2b;
+    }
+
+    .seccion-header span {
+      font-size: 2rem;
+      line-height: 1;
+    }
+
+    .seccion p {
+      font-size: 1.08rem;
+      color: #2f2a24;
+      line-height: 1.7;
+      margin-bottom: 1rem;
+    }
+
+    .versiculo {
+      background: #f8f2ea;
+      padding: 0.8rem 1.6rem;
+      border-radius: 48px;
+      display: inline-block;
+      font-weight: 500;
+      color: #3a2c1f;
+      margin: 0.5rem 0 0.8rem 0;
+      border: 1px solid #dccfc2;
+      font-size: 1.05rem;
+    }
+
+    .versiculo i {
+      font-style: normal;
+      background: #e2d4c6;
+      padding: 0.1rem 0.8rem;
+      border-radius: 32px;
+      margin-right: 6px;
+      font-weight: 400;
+    }
+
+    .reflexion {
+      background: #e8dfd4;
+      padding: 1.8rem 2.2rem;
+      border-radius: 32px;
+      margin: 2.2rem 0 1.8rem 0;
+      border: 1px solid #cebcab;
+    }
+
+    .reflexion h3 {
+      font-size: 1.8rem;
+      font-weight: 600;
+      color: #2d2a22;
+      margin-bottom: 0.8rem;
+    }
+
+    .reflexion p {
+      font-size: 1.15rem;
+      line-height: 1.7;
+      color: #2a241e;
+    }
+
+    .firma {
+      margin-top: 2.8rem;
+      padding-top: 1.8rem;
+      border-top: 2px dashed #cdbcaa;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.5rem 1rem;
+    }
+
+    .firma .nombre {
+      font-size: 1.4rem;
+      font-weight: 600;
+      color: #1a2c29;
+    }
+
+    .firma .cargo {
+      font-size: 1.1rem;
+      color: #4f3d2d;
+      background: #eee6dc;
+      padding: 0.3rem 1.3rem;
+      border-radius: 60px;
+    }
+
+    .emoji-icon {
+      font-size: 1.6rem;
+      line-height: 1;
+      margin-right: 4px;
+    }
+
+    .highlight {
+      background: #f2ebe1;
+      padding: 0.1rem 0.4rem;
+      border-radius: 12px;
+      font-weight: 500;
+      color: #1f3a33;
+    }
+
+    /* responsive */
+    @media (max-width: 600px) {
+      body { padding: 1rem 0.8rem; }
+      .container { padding: 1.8rem 1.2rem; }
+      h1 { font-size: 1.9rem; }
+      .subtitulo { font-size: 1rem; padding: 0.2rem 1.2rem; }
+      .cita-biblia { font-size: 1.2rem; padding: 1.2rem 1.2rem; }
+      .seccion-header h2 { font-size: 1.5rem; }
+      .firma { flex-direction: column; align-items: flex-start; }
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <!-- Encabezado -->
+  <h1>👫 LA IDEOLOGÍA DE GÉNERO</h1>
+  <div class="subtitulo">📖🌎 ¿Qué enseña la Biblia?</div>
+
+  <div class="cita-biblia">
+    “Y creó Dios al hombre a su imagen; a imagen de Dios lo creó; <br><i>varón y hembra los creó</i>.” <span style="font-weight:400; background: transparent; padding-left: 8px;">(Génesis 1:27)</span>
+  </div>
+
+  <p class="lead">
+    Vivimos en una época donde la identidad humana es objeto de intensos debates culturales. Como cristianos, nuestra autoridad final no es la opinión pública ni las corrientes sociales, sino la Palabra de Dios.
+  </p>
+
+  <!-- SECCIÓN 1 -->
+  <div class="seccion">
+    <div class="seccion-header">
+      <span>👫</span>
+      <h2>1. Dios creó dos sexos: varón y mujer</h2>
+    </div>
+    <p>La Biblia enseña que Dios creó a la humanidad con una identidad sexual definida desde la creación. El diseño divino no fue producto del azar ni una construcción cultural, sino parte del propósito sabio y perfecto de Dios.</p>
+    <p>El hombre y la mujer poseen igual dignidad porque ambos fueron creados a imagen de Dios, pero fueron diseñados con diferencias complementarias para reflejar la gloria del Creador.</p>
+    <div class="versiculo"><i>📖</i> Génesis 1:27 · Mateo 19:4</div>
+    <p style="margin-top: 0.8rem;">Jesús mismo confirmó el diseño establecido desde el principio: <span class="highlight">“el que los hizo al principio, varón y hembra los hizo”</span>.</p>
+  </div>
+
+  <!-- SECCIÓN 2 -->
+  <div class="seccion">
+    <div class="seccion-header">
+      <span>👫</span>
+      <h2>2. La identidad humana proviene de Dios</h2>
+    </div>
+    <p>La cultura moderna suele enseñar que la identidad depende de sentimientos, percepciones o preferencias personales. Sin embargo, la Escritura enseña que nuestra identidad fundamental proviene de Dios, quien nos creó y nos conoce perfectamente.</p>
+    <div class="versiculo"><i>📖</i> Salmo 139:13-14</div>
+    <p>Nuestro valor no está determinado por cómo nos percibimos, sino por haber sido creados por Dios y llamados a vivir para Su gloria.</p>
+  </div>
+
+  <!-- SECCIÓN 3 -->
+  <div class="seccion">
+    <div class="seccion-header">
+      <span>👫</span>
+      <h2>3. ¿Qué es la ideología de género?</h2>
+    </div>
+    <p>La ideología de género sostiene, en términos generales, que el género puede ser independiente del sexo biológico y que cada persona puede definir su identidad según su autopercepción.</p>
+    <p>Desde una perspectiva bíblica, esta visión entra en conflicto con la enseñanza de que Dios es el Creador y Diseñador de la naturaleza humana.</p>
+    <p><span class="highlight">📖 La Biblia afirma que el ser humano encuentra plenitud cuando vive conforme al diseño de Dios</span> y no cuando redefine por sí mismo lo que Dios ha establecido.</p>
+    <div class="versiculo"><i>📖</i> Romanos 1:25 · Isaías 5:20</div>
+  </div>
+
+  <!-- SECCIÓN 4 -->
+  <div class="seccion">
+    <div class="seccion-header">
+      <span>👫</span>
+      <h2>4. Verdad y amor deben caminar juntos</h2>
+    </div>
+    <p>La respuesta cristiana no debe estar marcada por el odio, la burla o el rechazo hacia las personas. Toda persona, independientemente de sus luchas o creencias, posee dignidad porque fue creada a imagen de Dios.</p>
+    <p>Cristo nos llama a proclamar la verdad con amor.</p>
+    <div class="versiculo"><i>📖</i> Efesios 4:15</div>
+    <p>La Iglesia debe mantener la fidelidad a la verdad bíblica mientras extiende gracia, compasión y esperanza a todos aquellos que buscan a Dios.</p>
+  </div>
+
+  <!-- SECCIÓN 5 -->
+  <div class="seccion">
+    <div class="seccion-header">
+      <span>👫</span>
+      <h2>5. La verdadera transformación está en Cristo</h2>
+    </div>
+    <p>Todos los seres humanos, sin excepción, luchamos contra diversas manifestaciones del pecado y necesitamos la gracia salvadora de Cristo.</p>
+    <p>El evangelio no consiste en afirmar nuestros deseos, sino en ser transformados por el poder de Dios.</p>
+    <div class="versiculo"><i>📖</i> 2 Corintios 5:17 · Romanos 12:2</div>
+    <p>La esperanza cristiana no se encuentra en redefinir nuestra identidad, sino en encontrar nuestra identidad en Jesucristo.</p>
+  </div>
+
+  <!-- REFLEXIÓN -->
+  <div class="reflexion">
+    <h3>👫 Reflexión</h3>
+    <p>Dios no cometió errores al crear al ser humano. Su diseño es bueno, sabio y perfecto. En una cultura que constantemente redefine la verdad, los creyentes estamos llamados a permanecer firmes en la Palabra de Dios, mostrando al mismo tiempo la gracia y el amor de Cristo.</p>
+    <p style="font-weight: 500; margin-top: 1.2rem;">La pregunta más importante no es quién dice el mundo que soy, sino: <span style="background: #ccbcab; padding: 0.1rem 0.6rem; border-radius: 30px;">¿quién dice Dios que soy?</span></p>
+    <div style="margin-top: 1.2rem; font-size: 1.15rem; border-left: 4px solid #9b846e; padding-left: 1.2rem; background: #ddcfbf; border-radius: 12px; padding: 0.6rem 1.2rem;">
+      📖 <em>“De modo que si alguno está en Cristo, nueva criatura es.”</em> (2 Corintios 5:17)
+    </div>
+  </div>
+
+  <!-- FIRMA -->
+  <div class="firma">
+    <div>
+      <span class="nombre">✍🏿👨🏿‍✈️ Pastor Romel Tenorio M.</span>
+    </div>
+    <div class="cargo">
+      🫶🏿 Lider del Ministerio Cristiano Internacional Policías 🚔 de Jesucristo Rey 👑
+    </div>
+  </div>
+
+  <!-- pequeño detalle final -->
+  <div style="margin-top: 1rem; font-size: 0.9rem; color: #8d7b68; text-align: right; border-top: 1px solid #e3d7ca; padding-top: 1.2rem;">
+    <span>🕊️ Gracia y verdad · Efesios 4:15</span>
+  </div>
+
+</div>
+</body>
+</html>
